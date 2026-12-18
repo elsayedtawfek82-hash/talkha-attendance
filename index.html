@@ -33,6 +33,8 @@
     th { background: #f8fafc; color: #0f4c81; }
     .hidden { display: none; }
   </style>
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0d6efd">
 </head>
 <body>
   <header>
@@ -425,6 +427,11 @@
     }
 
     fillSettingsForm();
+  </script>
+  <script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js');
+}
   </script>
 </body>
 </html>
